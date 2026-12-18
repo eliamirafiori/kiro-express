@@ -51,7 +51,7 @@ const CONFIG = deepFreeze({
     { SYMBOL: 'horns', NAME: 'LILITH' },
     { SYMBOL: 'sigil', NAME: 'MAMMON' },
   ],
-  HELL_START: 20, HELL_FULL: 30,  // scores where hell begins opening / is fully open
+  HELL_START: 5, HELL_FULL: 10,  // scores where hell begins opening / is fully open
   SATANIC_CHANCE: { BASE: 0.2, START: 0.35, END: 0.7 },  // chance per new pair: <20, at 20, at 49
   HELL_GLOW_HEIGHT: 260, HELL_GLOW_ALPHA: { START: 0.15, END: 0.3, FULL: 0.6 },
   STONE_ENGRAVE_Y: 40,            // distance from the cap edge to the symbol
