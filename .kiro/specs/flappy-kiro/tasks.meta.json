@@ -1,0 +1,316 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `app/index.html`": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583188052
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583232099
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583295366
+      }
+    ],
+    "1.2 Create `app/game.js` with CONFIG and the main loop": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583191173
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583235067
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583306474
+      }
+    ],
+    "2.1 Implement `Ghost` physics": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583193809
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583313941
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583333610
+      }
+    ],
+    "2.2 Implement `Input`": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583196469
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583338101
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583357827
+      }
+    ],
+    "3.1 Implement `Tombstones` spawning, scrolling and recycling": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583199115
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583365074
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583392281
+      }
+    ],
+    "4.1 Implement collision detection": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583201741
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583399679
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583419291
+      }
+    ],
+    "4.2 Implement scoring": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583204374
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583423885
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583441372
+      }
+    ],
+    "5.1 Implement the start, playing and game over states": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583207002
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583448565
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583474183
+      }
+    ],
+    "6.1 Implement `Renderer` offscreen canvases": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583209628
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583481367
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583520867
+      }
+    ],
+    "6.2 Implement `Background` cloud layers": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583212259
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583525418
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583569141
+      }
+    ],
+    "6.3 Draw the ghost, tombstones, ground and `UI`": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583214893
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583573743
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583599814
+      }
+    ],
+    "7.1 Implement `Effects`": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583217529
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583607007
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583654268
+      }
+    ],
+    "7.2 Implement `Sound`": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583220179
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583658798
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583691555
+      }
+    ],
+    "8.1 Connect all components in the game loop and state transitions": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583222825
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583699480
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583738058
+      }
+    ],
+    "9. Final checkpoint": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583225465
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583745518
+      },
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583750028
+      }
+    ],
+    "1. Scaffold the page and CONFIG": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583309116
+      }
+    ],
+    "2. Implement the ghost and input": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583360457
+      }
+    ],
+    "3. Implement the tombstone pool": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583395134
+      }
+    ],
+    "4. Implement collision and scoring": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583444031
+      }
+    ],
+    "5. Implement the game state flow": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583476817
+      }
+    ],
+    "6. Implement rendering": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583602450
+      }
+    ],
+    "7. Implement effects and audio": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583694547
+      }
+    ],
+    "8. Wire everything together": [
+      {
+        "executionId": "ae858657-391a-42f9-a9d3-6e76a15ef47a",
+        "chatSessionId": "sess_3491a748-d590-473f-9aa1-64f85d41c6cf",
+        "timestamp": 1797583740687
+      }
+    ]
+  }
+}
