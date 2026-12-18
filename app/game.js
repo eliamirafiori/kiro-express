@@ -53,6 +53,8 @@ const CONFIG = deepFreeze({
   ],
   HELL_START: 5, HELL_FULL: 10,  // scores where hell begins opening / is fully open
   SATANIC_CHANCE: { BASE: 0.2, START: 0.35, END: 0.7 },  // chance per new pair: <20, at 20, at 49
+  PENTAGRAM_SCORES: 5,            // scores after HELL_FULL until the moon pentagram is complete
+  PENTAGRAM_SPEED: 0.5,           // progress per second when easing between scores
   HELL_GLOW_HEIGHT: 260, HELL_GLOW_ALPHA: { START: 0.15, END: 0.3, FULL: 0.6 },
   STONE_ENGRAVE_Y: 40,            // distance from the cap edge to the symbol
   STONE_CAP_HEIGHT: 24,           // rounded cap on the end facing the gap
@@ -82,7 +84,7 @@ const CONFIG = deepFreeze({
   COLORS: {
     SKY_TOP: '#0b1026', SKY_BOTTOM: '#2a2f6b', MOON: '#f4f1de', STAR: '#ffffff',
     CLOUD: '#ffffff', STONE: '#6b7280', STONE_DARK: '#4b5563', ENGRAVE: '#374151', GROUND: '#1f2937',
-    MOON_RED: '#d62828', ENGRAVE_SATANIC: '#8b1a1a', HELL: '#ff2a0a',
+    MOON_RED: '#d62828', MOON_PENTAGRAM: '#4a0505', ENGRAVE_SATANIC: '#8b1a1a', HELL: '#ff2a0a',
     TEXT: '#ffffff', POPUP: '#ffd166', PARTICLE: '#cbd5ff',
   },
   FONT: '16px monospace',
@@ -171,6 +173,46 @@ const Renderer = {
     }
   },
   // Same scene with a red moon painted over the normal one
+  moonProgress: 0,   // 0..1 pentagram reveal, eased toward the score-based target
+  _lastMoonT: 0,
+  // Pentagram slides in from the right edge of the red moon to its centre as score goes 50 -> 55
+  drawMoonPentagram(context, score, now) {
+    const dt = Math.min(0.1, (now - Renderer._lastMoonT) / 1000);
+    Renderer._lastMoonT = now;
+    const target = Math.max(0, Math.min(1, (score - CONFIG.HELL_FULL) / CONFIG.PENTAGRAM_SCORES));
+    if (target === 0) Renderer.moonProgress = 0;
+    else Renderer.moonProgress = Math.min(target, Renderer.moonProgress + CONFIG.PENTAGRAM_SPEED * dt);
+    const p = Renderer.moonProgress;
+    if (p <= 0) return;
+    const m = CONFIG.MOON;
+    const r = m.R - 5;
+    context.save();
+    // Clip to the moon disc: the pentagram sits behind the moon's right edge
+    // and slides left into the centre, rolling like a wheel as it moves
+    context.beginPath();
+    context.arc(m.X, m.Y, m.R, 0, Math.PI * 2);
+    context.clip();
+    const offset = (1 - p) * (m.R + r);
+    context.translate(m.X + offset, m.Y);
+    context.rotate(offset / r);
+    context.strokeStyle = CONFIG.COLORS.MOON_PENTAGRAM;
+    context.lineWidth = 4;
+    context.lineJoin = 'miter';
+    context.beginPath();
+    context.arc(0, 0, r, 0, Math.PI * 2);
+    context.stroke();
+    context.beginPath();
+    for (let i = 0; i < 5; i++) {
+      const a = -Math.PI / 2 + i * Math.PI * 4 / 5;   // every second vertex draws the star
+      const x = Math.cos(a) * r;
+      const y = Math.sin(a) * r;
+      if (i === 0) context.moveTo(x, y); else context.lineTo(x, y);
+    }
+    context.closePath();
+    context.stroke();
+    context.restore();
+    context.globalAlpha = 1;
+  },
   _buildRedBackground() {
     const { offscreen, offCtx } = Renderer._createCanvas(CONFIG.W, CONFIG.H);
     offCtx.drawImage(Renderer.bg, 0, 0);
@@ -872,6 +914,8 @@ function draw(context) {
   Effects.beginScene(context);
   const score = state.score;
   context.drawImage(score >= CONFIG.HELL_FULL ? Renderer.bgRed : Renderer.bg, 0, 0);
+  if (score >= CONFIG.HELL_FULL || Renderer.moonProgress > 0) Renderer.drawMoonPentagram(context, score, performance.now());
+  else Renderer._lastMoonT = performance.now();
   Background.draw(context);
   // Hell opening: red light rising from the ground
   if (score >= CONFIG.HELL_START) {
